@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "project": "zen-proxy",
+  "remote": "uladziislau/zen-proxy",
+  "class": "tool",
+  "lifecycle": "active",
+  "stateSource": {
+    "type": "backlog",
+    "path": "data/modules/development/tasks.development.json"
+  },
+  "adapter": {
+    "type": "data-only"
+  }
+}
